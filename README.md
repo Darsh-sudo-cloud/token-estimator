@@ -16,7 +16,7 @@
 
 <p align="center">
   <!-- Add the live demo link here after deploying -->
-  <strong>Live demo: coming soon</strong>
+  <strong>Live demo: https://darsh-sudo-cloud.github.io/token-estimator/</strong>
 </p>
 
 ---
